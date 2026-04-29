@@ -145,5 +145,5 @@ This model can be used by HR teams to:
 
 
 <div align="center">
-  <sub>Built with 🧠 curiosity and ☕ chai | © 2024</sub>
+  <sub>Built with 🧠 curiosity and ☕ chai | © 2026</sub>
 </div>
